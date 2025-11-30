@@ -23,13 +23,14 @@ A trained ML model predicts sentiment (Positive / Neutral / Negative)
 
 Output is returned to the user
 
-🛠 Tech Stack
-Layer	Technologies
-Programming	Python
-Libraries	NumPy, Pandas, Scikit-Learn, NLTK
-ML	Logistic Regression / SVM (Model trained on prepared dataset)
-Web App (optional)	Flask
-Deployment	Local execution / Web UI
+| Layer              | Technologies                                                  |
+| ------------------ | ------------------------------------------------------------- |
+| Programming        | Python                                                        |
+| Libraries          | NumPy, Pandas, Scikit-Learn, NLTK                             |
+| ML                 | Logistic Regression / SVM (Model trained on prepared dataset) |
+| Web App (optional) | Flask                                                         |
+| Deployment         | Local execution / Web UI                                      |
+
 
 
 🚀 Features
